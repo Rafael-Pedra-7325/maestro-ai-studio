@@ -1,14 +1,17 @@
 services:
   - type: web
-    name: maestro-web
+    name: maestro-ai-studio
     runtime: static
     buildCommand: cd web && npm ci --include=dev && npm run build
     staticPublishPath: web/dist
     envVars:
+      - key: NODE_VERSION
+        value: "22"
       - key: VITE_API_URL
-        value: https://maestro-api.onrender.com # use a URL que o Render criar
+        value: https://maestro-ai-studio-api.onrender.com # endereço da API, sem barra no fim
+
   - type: web
-    name: maestro-api
+    name: maestro-ai-studio-api
     runtime: node
     plan: free
     buildCommand: cd api && npm ci --include=dev && npm run build
@@ -18,7 +21,7 @@ services:
       - key: NODE_VERSION
         value: "22"
       - key: ORIGEM_PERMITIDA
-        value: https://maestro-web.onrender.com # só o endereço do site
+        value: https://maestro-ai-studio.onrender.com # endereço do site, sem barra no fim
       - key: LLM_API_KEY
         sync: false # você digita no painel, nunca no código
       - key: LLM_MODELO
