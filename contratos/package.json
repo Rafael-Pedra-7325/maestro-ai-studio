@@ -1,0 +1,9 @@
+{
+  "name": "@maestro/contratos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "tipos": "tsc --noEmit" },
+  "dependencies": { "zod": "^4.6.7" }
+}

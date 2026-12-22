@@ -1,0 +1,402 @@
+[
+ {
+  "texto": "Meu boleto não chegou esse mês",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Fui cobrado duas vezes na mesma compra",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Quero o reembolso da última mensalidade",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "A fatura veio com valor errado",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Como faço pra mudar a data de vencimento?",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Paguei ontem e ainda aparece em aberto",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Preciso da nota fiscal de novembro",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Vocês debitaram um valor que eu não reconheço",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Tem juros na minha conta, por quê?",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Me manda a segunda via por favor",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Cancelei o plano e continuam me cobrando",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Posso pagar no pix em vez do cartão?",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Meu cartão venceu, onde atualizo?",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Quanto eu devo no total?",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "O desconto prometido não veio na conta",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Quero parcelar o que está atrasado",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Recebi um aviso de protesto e já quitei",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Caiu duas vezes no meu extrato",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Preciso do recibo para o contador",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Dá pra antecipar as parcelas?",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "O estorno ainda não apareceu",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Por que minha mensalidade aumentou?",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Não autorizei essa renovação",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "O código de barras do boleto não passa no banco",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Minha empresa precisa trocar o CNPJ da fatura",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Fiz o pix e nada de confirmarem",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Meu nome foi parar no Serasa por causa de vocês",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Esse mês veio mais caro que o normal",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Quero contestar a cobrança do dia 5",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Tem como tirar a multa?",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Preciso do comprovante de pagamento de outubro",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Cobraram a taxa de instalação de novo",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Quando cai o débito automático?",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "A conta veio no nome do antigo dono",
+  "categoria": "cobrança"
+ },
+ {
+  "texto": "Quanto custa o plano para 10 pessoas?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Quero contratar para a minha loja",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Vocês têm teste grátis?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Qual a diferença entre o essencial e o profissional?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Consigo desconto se fechar o ano?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Preciso de uma proposta até sexta",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Queria conhecer melhor o produto antes de assinar",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Tem versão para escola?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Quero falar com um vendedor",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Atendem empresas pequenas?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Dá para fazer upgrade no meio do mês?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Estou comparando vocês com um concorrente",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Quero colocar mais 5 pessoas na minha conta",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Me passa os valores por favor",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Fazem demonstração online?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Tem fidelidade ou posso sair quando quiser?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Qual plano tem relatórios?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Vocês dão desconto para ONG?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Somos uma clínica e precisamos de 12 licenças",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Quanto fica por ano à vista?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "O plano empresarial inclui treinamento?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Quero migrar do sistema antigo para o de vocês",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Vi o anúncio e me interessei",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Tem algum pacote para revenda?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Me liga para explicar como funciona a contratação",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Aceitam contrato por projeto?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Qual o limite de usuários do plano básico?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Vocês atendem fora do Brasil?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Gostaria de um orçamento para 80 funcionários",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Posso começar com um plano menor e crescer depois?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Tem promoção de fim de ano?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Quais formas de contratação vocês oferecem?",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Quero saber se serve para restaurante",
+  "categoria": "vendas"
+ },
+ {
+  "texto": "Não consigo entrar na minha conta",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "O aplicativo fecha sozinho",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "Esqueci minha senha",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "Dá erro 500 quando salvo",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "Está muito lento hoje",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "A tela fica branca depois do login",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "Não recebo o código de verificação",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "O sistema caiu de novo?",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "Como integro com a minha planilha?",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "O relatório não carrega",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "A impressora não aparece na lista",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "Travou no meio do cadastro",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "Atualizei e parou de funcionar",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "As notificações não chegam no celular",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "Perdi meus dados depois da atualização",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "O botão de exportar não faz nada",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "Não abre no Safari",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "Diz que meu usuário está bloqueado",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "A sincronização está parada desde ontem",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "Como configuro o e-mail?",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "O arquivo que subi ficou corrompido",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "Aparece uma mensagem de permissão negada",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "Meu acesso expirou e não sei por quê",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "A câmera não liga na videochamada",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "Sumiu o menu lateral",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "A API está devolvendo 401",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "Fica carregando para sempre",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "Não consigo anexar um PDF",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "O som não funciona na chamada",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "Os horários aparecem errados no calendário",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "Quando clico em pagar a página trava",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "O QR code não é reconhecido",
+  "categoria": "técnico"
+ },
+ {
+  "texto": "A busca não encontra nada",
+  "categoria": "técnico"
+ }
+]

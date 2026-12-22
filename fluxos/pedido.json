@@ -1,0 +1,155 @@
+{
+  "versao": 1,
+  "nome": "Pedido por mensagem solta",
+  "blocos": [
+    {
+      "id": "mensagem",
+      "tipo": "mensagem",
+      "nome": "",
+      "posicao": {
+        "x": 0,
+        "y": 150
+      },
+      "config": {
+        "exemplo": "opa, manda 3 pacotes de café e duas caixas de leite pra mim? o cep é 01310-100, valeu"
+      }
+    },
+    {
+      "id": "anotar",
+      "tipo": "agente",
+      "nome": "Agente anotador",
+      "posicao": {
+        "x": 206,
+        "y": 150
+      },
+      "config": {
+        "instrucoes": "Você transforma mensagens soltas em pedidos. Monte o pedido com os itens e, se houver CEP, consulte o endereço.",
+        "ferramentas": [
+          "montar_pedido",
+          "consultar_cep"
+        ],
+        "maxPassos": 4
+      }
+    },
+    {
+      "id": "estoque",
+      "tipo": "ferramenta",
+      "nome": "",
+      "posicao": {
+        "x": 412,
+        "y": 150
+      },
+      "config": {
+        "ferramenta": "consultar_estoque",
+        "argumentos": {
+          "itens": "{{itens}}"
+        }
+      }
+    },
+    {
+      "id": "condicao",
+      "tipo": "condicao",
+      "nome": "Tem tudo em estoque?",
+      "posicao": {
+        "x": 618,
+        "y": 120
+      },
+      "config": {
+        "campo": "tem_estoque",
+        "operador": "igual",
+        "valor": "sim"
+      }
+    },
+    {
+      "id": "registrar",
+      "tipo": "ferramenta",
+      "nome": "",
+      "posicao": {
+        "x": 824,
+        "y": 50
+      },
+      "config": {
+        "ferramenta": "registrar_pedido",
+        "argumentos": {
+          "itens": "{{itens}}",
+          "total": "{{total}}"
+        }
+      }
+    },
+    {
+      "id": "confirmar",
+      "tipo": "resposta",
+      "nome": "Confirmar pedido",
+      "posicao": {
+        "x": 1030,
+        "y": 50
+      },
+      "config": {
+        "modelo": "Pedido {{pedido}} confirmado: {{resumo_itens}}. Total de {{total | reais}}. Entrega em {{endereco}}."
+      }
+    },
+    {
+      "id": "vendedor",
+      "tipo": "pessoa",
+      "nome": "Vendedor ajusta",
+      "posicao": {
+        "x": 824,
+        "y": 260
+      },
+      "config": {
+        "pendencia": "o que oferecer no lugar dos itens em falta."
+      }
+    },
+    {
+      "id": "combinar",
+      "tipo": "resposta",
+      "nome": "Combinar troca",
+      "posicao": {
+        "x": 1030,
+        "y": 260
+      },
+      "config": {
+        "modelo": "{{texto}}"
+      }
+    }
+  ],
+  "fios": [
+    {
+      "id": "mensagem-anotar",
+      "de": "mensagem",
+      "para": "anotar"
+    },
+    {
+      "id": "anotar-estoque",
+      "de": "anotar",
+      "para": "estoque"
+    },
+    {
+      "id": "estoque-condicao",
+      "de": "estoque",
+      "para": "condicao"
+    },
+    {
+      "id": "condicao-sim-registrar",
+      "de": "condicao",
+      "para": "registrar",
+      "saida": "sim"
+    },
+    {
+      "id": "condicao-nao-vendedor",
+      "de": "condicao",
+      "para": "vendedor",
+      "saida": "nao"
+    },
+    {
+      "id": "registrar-confirmar",
+      "de": "registrar",
+      "para": "confirmar"
+    },
+    {
+      "id": "vendedor-combinar",
+      "de": "vendedor",
+      "para": "combinar"
+    }
+  ]
+}

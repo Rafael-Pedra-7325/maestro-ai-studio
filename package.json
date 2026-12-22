@@ -1,0 +1,40 @@
+{
+  "name": "maestro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Estúdio visual onde agentes de IA são montados por blocos e executados ao vivo",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "workspaces": [
+    "contratos",
+    "api",
+    "web"
+  ],
+  "scripts": {
+    "dev": "node testes/dev.mjs",
+    "dev:api": "npm run dev -w api",
+    "dev:web": "npm run dev -w web",
+    "build": "npm run build -w api && npm run build -w web",
+    "tipos": "npm run tipos -w contratos && npm run tipos -w api && npm run tipos -w web && tsc --noEmit -p testes",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "gravar": "tsx --tsconfig testes/tsconfig.json testes/medicoes/gravar-demonstracao.ts",
+    "avaliar": "tsx --tsconfig testes/tsconfig.json testes/medicoes/classificacao.ts",
+    "memoria": "tsx --tsconfig testes/tsconfig.json testes/medicoes/memoria.ts",
+    "gif": "tsx --tsconfig testes/tsconfig.json testes/medicoes/gif.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.20.8",
+    "@types/pngjs": "^6.0.5",
+    "@types/ws": "^8.18.2",
+    "gifenc": "^1.0.3",
+    "pngjs": "^7.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
+    "ws": "^8.23.4"
+  }
+}

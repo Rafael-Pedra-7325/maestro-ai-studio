@@ -1,0 +1,188 @@
+{
+  "versao": 1,
+  "nome": "Triagem de suporte",
+  "blocos": [
+    {
+      "id": "mensagem",
+      "tipo": "mensagem",
+      "nome": "",
+      "posicao": {
+        "x": 0,
+        "y": 190
+      },
+      "config": {
+        "exemplo": "Oi! Perdi o boleto e preciso da segunda via da fatura de dezembro."
+      }
+    },
+    {
+      "id": "classificar",
+      "tipo": "classificar",
+      "nome": "",
+      "posicao": {
+        "x": 206,
+        "y": 150
+      },
+      "config": {
+        "instrucoes": "Você faz a triagem do atendimento. Escolha a categoria que melhor descreve a mensagem.",
+        "categorias": [
+          {
+            "id": "cobrança",
+            "descricao": "faturas, pagamentos, estornos e segunda via"
+          },
+          {
+            "id": "vendas",
+            "descricao": "planos, preços, contratação e propostas"
+          },
+          {
+            "id": "técnico",
+            "descricao": "erros, acesso, senha e lentidão"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cobranca",
+      "tipo": "agente",
+      "nome": "Agente cobrança",
+      "posicao": {
+        "x": 412,
+        "y": 10
+      },
+      "config": {
+        "instrucoes": "Você cuida de cobranças. Busque a fatura antes de responder. Se não houver cobrança em dobro, gere a segunda via. Nunca prometa estorno: isso é decisão de uma pessoa.",
+        "ferramentas": [
+          "buscar_fatura",
+          "gerar_segunda_via"
+        ],
+        "maxPassos": 4
+      }
+    },
+    {
+      "id": "vendas",
+      "tipo": "agente",
+      "nome": "Agente vendas",
+      "posicao": {
+        "x": 412,
+        "y": 175
+      },
+      "config": {
+        "instrucoes": "Você apresenta planos. Busque o plano citado e diga o preço exato que a ferramenta devolveu.",
+        "ferramentas": [
+          "buscar_plano"
+        ],
+        "maxPassos": 3
+      }
+    },
+    {
+      "id": "tecnico",
+      "tipo": "agente",
+      "nome": "Agente técnico",
+      "posicao": {
+        "x": 412,
+        "y": 340
+      },
+      "config": {
+        "instrucoes": "Você faz o primeiro atendimento técnico. Consulte o status do serviço e resuma o problema para o time.",
+        "ferramentas": [
+          "consultar_status"
+        ],
+        "maxPassos": 3
+      }
+    },
+    {
+      "id": "condicao",
+      "tipo": "condicao",
+      "nome": "",
+      "posicao": {
+        "x": 618,
+        "y": 70
+      },
+      "config": {
+        "campo": "valor",
+        "operador": "maior",
+        "valor": "500"
+      }
+    },
+    {
+      "id": "pessoa",
+      "tipo": "pessoa",
+      "nome": "",
+      "posicao": {
+        "x": 824,
+        "y": 280
+      },
+      "config": {
+        "pendencia": "como resolver o caso e responder ao cliente."
+      }
+    },
+    {
+      "id": "resposta",
+      "tipo": "resposta",
+      "nome": "",
+      "posicao": {
+        "x": 1030,
+        "y": 95
+      },
+      "config": {
+        "modelo": "{{texto}}"
+      }
+    }
+  ],
+  "fios": [
+    {
+      "id": "mensagem-classificar",
+      "de": "mensagem",
+      "para": "classificar"
+    },
+    {
+      "id": "classificar-cobranca-cobranca",
+      "de": "classificar",
+      "para": "cobranca",
+      "saida": "cobrança"
+    },
+    {
+      "id": "classificar-vendas-vendas",
+      "de": "classificar",
+      "para": "vendas",
+      "saida": "vendas"
+    },
+    {
+      "id": "classificar-tecnico-tecnico",
+      "de": "classificar",
+      "para": "tecnico",
+      "saida": "técnico"
+    },
+    {
+      "id": "cobranca-condicao",
+      "de": "cobranca",
+      "para": "condicao"
+    },
+    {
+      "id": "vendas-condicao",
+      "de": "vendas",
+      "para": "condicao"
+    },
+    {
+      "id": "tecnico-pessoa",
+      "de": "tecnico",
+      "para": "pessoa"
+    },
+    {
+      "id": "condicao-sim-pessoa",
+      "de": "condicao",
+      "para": "pessoa",
+      "saida": "sim"
+    },
+    {
+      "id": "condicao-nao-resposta",
+      "de": "condicao",
+      "para": "resposta",
+      "saida": "nao"
+    },
+    {
+      "id": "pessoa-resposta",
+      "de": "pessoa",
+      "para": "resposta"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "versao": 1,
+  "nome": "Vendas com vários agentes",
+  "blocos": [
+    {
+      "id": "mensagem",
+      "tipo": "mensagem",
+      "nome": "",
+      "posicao": {
+        "x": 0,
+        "y": 170
+      },
+      "config": {
+        "exemplo": "Somos uma clínica com 12 pessoas e queremos o plano profissional, com pagamento anual. Fica quanto?"
+      }
+    },
+    {
+      "id": "perfil",
+      "tipo": "agente",
+      "nome": "Agente de perfil",
+      "posicao": {
+        "x": 206,
+        "y": 70
+      },
+      "config": {
+        "instrucoes": "Você descobre quem é o cliente. Registre o tamanho da equipe e o ramo.",
+        "ferramentas": [
+          "registrar_perfil"
+        ],
+        "maxPassos": 3
+      }
+    },
+    {
+      "id": "catalogo",
+      "tipo": "agente",
+      "nome": "Agente de catálogo",
+      "posicao": {
+        "x": 206,
+        "y": 270
+      },
+      "config": {
+        "instrucoes": "Você conhece os planos. Busque o plano que o cliente citou.",
+        "ferramentas": [
+          "buscar_plano"
+        ],
+        "maxPassos": 3
+      }
+    },
+    {
+      "id": "proposta",
+      "tipo": "agente",
+      "nome": "Agente de proposta",
+      "posicao": {
+        "x": 412,
+        "y": 170
+      },
+      "config": {
+        "instrucoes": "Você fecha a proposta. Use o perfil e o plano já levantados e calcule o total de um ano.",
+        "ferramentas": [
+          "calcular_proposta"
+        ],
+        "maxPassos": 3
+      }
+    },
+    {
+      "id": "condicao",
+      "tipo": "condicao",
+      "nome": "",
+      "posicao": {
+        "x": 618,
+        "y": 140
+      },
+      "config": {
+        "campo": "total",
+        "operador": "maior",
+        "valor": "15000"
+      }
+    },
+    {
+      "id": "gerente",
+      "tipo": "pessoa",
+      "nome": "Gerente aprova",
+      "posicao": {
+        "x": 824,
+        "y": 300
+      },
+      "config": {
+        "pendencia": "se a proposta pode sair com esse desconto."
+      }
+    },
+    {
+      "id": "resposta",
+      "tipo": "resposta",
+      "nome": "",
+      "posicao": {
+        "x": 1030,
+        "y": 150
+      },
+      "config": {
+        "modelo": "{{texto}}"
+      }
+    }
+  ],
+  "fios": [
+    {
+      "id": "mensagem-perfil",
+      "de": "mensagem",
+      "para": "perfil"
+    },
+    {
+      "id": "mensagem-catalogo",
+      "de": "mensagem",
+      "para": "catalogo"
+    },
+    {
+      "id": "perfil-proposta",
+      "de": "perfil",
+      "para": "proposta"
+    },
+    {
+      "id": "catalogo-proposta",
+      "de": "catalogo",
+      "para": "proposta"
+    },
+    {
+      "id": "proposta-condicao",
+      "de": "proposta",
+      "para": "condicao"
+    },
+    {
+      "id": "condicao-sim-gerente",
+      "de": "condicao",
+      "para": "gerente",
+      "saida": "sim"
+    },
+    {
+      "id": "condicao-nao-resposta",
+      "de": "condicao",
+      "para": "resposta",
+      "saida": "nao"
+    },
+    {
+      "id": "gerente-resposta",
+      "de": "gerente",
+      "para": "resposta"
+    }
+  ]
+}
